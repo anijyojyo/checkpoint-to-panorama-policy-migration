@@ -1,0 +1,13 @@
+{
+  "device_group": "dg-demo",
+  "from_zones": [
+    "zone-demo"
+  ],
+  "to_zones": [
+    "zone-demo"
+  ],
+  "log_profile": "demo-log",
+  "profile_group": "demo-profile",
+  "rule_prefix": "MIG",
+  "object_prefix": "MIG"
+}
