@@ -1,0 +1,167 @@
+{
+  "uid": "cdf3a3d5-1e7b-55b7-a109-c547999007b3",
+  "name": "Training access layer",
+  "from": 1,
+  "to": 4,
+  "total": 4,
+  "rulebase": [
+    {
+      "uid": "d1d153e4-75ff-520f-8023-628818cb85f4",
+      "type": "access-section",
+      "name": "Application access",
+      "rulebase": [
+        {
+          "uid": "bda03abf-258a-5274-bc34-90a9fc79f88b",
+          "type": "access-rule",
+          "name": "Allow application TLS",
+          "enabled": true,
+          "source": [
+            "dc185d14-9397-5164-94eb-92558ef63c53"
+          ],
+          "destination": [
+            "dd9f39dc-007e-5476-944c-830016ba9cdb"
+          ],
+          "service": [
+            "7b1c22fe-be73-56ed-8803-b69608ae4860"
+          ],
+          "action": "88df2cc2-b9f7-5857-917a-1c322a390c25",
+          "track": {
+            "type": "bcb33e9d-a942-5f29-be43-1b85788ab0ba"
+          },
+          "install-on": [
+            "3206e120-5de8-5943-abb5-04137584696b"
+          ],
+          "vpn": [
+            "6b1bf2a2-21e0-55ed-9386-96b5d873138a"
+          ],
+          "time": [
+            "6b1bf2a2-21e0-55ed-9386-96b5d873138a"
+          ],
+          "content": [
+            "6b1bf2a2-21e0-55ed-9386-96b5d873138a"
+          ],
+          "rule-number": 1,
+          "source-negate": false,
+          "destination-negate": false,
+          "service-negate": false,
+          "content-negate": false
+        },
+        {
+          "uid": "d2a5756e-33f7-5f5d-91f1-a7a5f71e60db",
+          "type": "access-rule",
+          "name": "Allow metrics",
+          "enabled": true,
+          "source": [
+            "bf09a8c8-a4ce-50be-841b-f158cc72a265"
+          ],
+          "destination": [
+            "dd9f39dc-007e-5476-944c-830016ba9cdb"
+          ],
+          "service": [
+            "d5718a76-3ebd-5953-8706-854e00220521"
+          ],
+          "action": "88df2cc2-b9f7-5857-917a-1c322a390c25",
+          "track": {
+            "type": "bcb33e9d-a942-5f29-be43-1b85788ab0ba"
+          },
+          "install-on": [
+            "3206e120-5de8-5943-abb5-04137584696b"
+          ],
+          "vpn": [
+            "6b1bf2a2-21e0-55ed-9386-96b5d873138a"
+          ],
+          "time": [
+            "6b1bf2a2-21e0-55ed-9386-96b5d873138a"
+          ],
+          "content": [
+            "6b1bf2a2-21e0-55ed-9386-96b5d873138a"
+          ],
+          "rule-number": 2,
+          "source-negate": false,
+          "destination-negate": false,
+          "service-negate": false,
+          "content-negate": false
+        },
+        {
+          "uid": "903c6fe2-02dd-5ac7-a1d6-b54cfa91b0d7",
+          "type": "access-rule",
+          "name": "Maintenance SSH",
+          "enabled": false,
+          "source": [
+            "c735f48f-caf5-508d-a178-eb35948e3402"
+          ],
+          "destination": [
+            "dd9f39dc-007e-5476-944c-830016ba9cdb"
+          ],
+          "service": [
+            "60c38acc-5dae-5411-b9ae-2ffe32d2dded"
+          ],
+          "action": "88df2cc2-b9f7-5857-917a-1c322a390c25",
+          "track": {
+            "type": "bcb33e9d-a942-5f29-be43-1b85788ab0ba"
+          },
+          "install-on": [
+            "3206e120-5de8-5943-abb5-04137584696b"
+          ],
+          "vpn": [
+            "6b1bf2a2-21e0-55ed-9386-96b5d873138a"
+          ],
+          "time": [
+            "6b1bf2a2-21e0-55ed-9386-96b5d873138a"
+          ],
+          "content": [
+            "6b1bf2a2-21e0-55ed-9386-96b5d873138a"
+          ],
+          "rule-number": 3,
+          "source-negate": false,
+          "destination-negate": false,
+          "service-negate": false,
+          "content-negate": false
+        }
+      ]
+    },
+    {
+      "uid": "cefb7e52-0524-5dd7-9eb1-d68b05efeeb5",
+      "type": "access-section",
+      "name": "Cleanup",
+      "rulebase": [
+        {
+          "uid": "83a2f720-9004-5a4a-b0d2-108f705e4f5e",
+          "type": "access-rule",
+          "name": "Default cleanup",
+          "enabled": true,
+          "source": [
+            "6b1bf2a2-21e0-55ed-9386-96b5d873138a"
+          ],
+          "destination": [
+            "6b1bf2a2-21e0-55ed-9386-96b5d873138a"
+          ],
+          "service": [
+            "6b1bf2a2-21e0-55ed-9386-96b5d873138a"
+          ],
+          "action": "5ba838a8-da26-5f59-8637-db5a1c04b427",
+          "track": {
+            "type": "bcb33e9d-a942-5f29-be43-1b85788ab0ba"
+          },
+          "install-on": [
+            "3206e120-5de8-5943-abb5-04137584696b"
+          ],
+          "vpn": [
+            "6b1bf2a2-21e0-55ed-9386-96b5d873138a"
+          ],
+          "time": [
+            "6b1bf2a2-21e0-55ed-9386-96b5d873138a"
+          ],
+          "content": [
+            "6b1bf2a2-21e0-55ed-9386-96b5d873138a"
+          ],
+          "rule-number": 4,
+          "source-negate": false,
+          "destination-negate": false,
+          "service-negate": false,
+          "content-negate": false
+        }
+      ]
+    }
+  ]
+}

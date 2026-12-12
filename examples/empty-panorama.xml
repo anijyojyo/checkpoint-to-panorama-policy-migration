@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+  <shared/>
+  <devices>
+    <entry name="localhost.localdomain">
+      <device-group>
+        <entry name="dg-demo">
+          <pre-rulebase><security><rules/></security></pre-rulebase>
+        </entry>
+      </device-group>
+    </entry>
+  </devices>
+</config>

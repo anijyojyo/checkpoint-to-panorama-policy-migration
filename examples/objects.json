@@ -1,0 +1,104 @@
+[
+  {
+    "uid": "6b1bf2a2-21e0-55ed-9386-96b5d873138a",
+    "type": "CpmiAnyObject",
+    "name": "Any"
+  },
+  {
+    "uid": "88df2cc2-b9f7-5857-917a-1c322a390c25",
+    "type": "RulebaseAction",
+    "name": "Accept"
+  },
+  {
+    "uid": "5ba838a8-da26-5f59-8637-db5a1c04b427",
+    "type": "RulebaseAction",
+    "name": "Drop"
+  },
+  {
+    "uid": "bcb33e9d-a942-5f29-be43-1b85788ab0ba",
+    "type": "Track",
+    "name": "Log"
+  },
+  {
+    "uid": "3206e120-5de8-5943-abb5-04137584696b",
+    "type": "Global",
+    "name": "Policy Targets"
+  },
+  {
+    "uid": "dd9f39dc-007e-5476-944c-830016ba9cdb",
+    "type": "host",
+    "name": "application-server",
+    "ipv4-address": "198.51.100.20"
+  },
+  {
+    "uid": "c735f48f-caf5-508d-a178-eb35948e3402",
+    "type": "host",
+    "name": "operations-station",
+    "ipv4-address": "192.0.2.90"
+  },
+  {
+    "uid": "9777bae5-5074-549d-a1ac-1ab84d52f2b7",
+    "type": "network",
+    "name": "client-lab",
+    "subnet4": "192.0.2.0",
+    "mask-length4": 25
+  },
+  {
+    "uid": "bf09a8c8-a4ce-50be-841b-f158cc72a265",
+    "type": "address-range",
+    "name": "job-runners",
+    "ipv4-address-first": "203.0.113.20",
+    "ipv4-address-last": "203.0.113.25"
+  },
+  {
+    "uid": "be69bf62-549c-5829-9d59-b2fab361c1ca",
+    "type": "group",
+    "name": "interactive-clients",
+    "members": [
+      "9777bae5-5074-549d-a1ac-1ab84d52f2b7",
+      "c735f48f-caf5-508d-a178-eb35948e3402"
+    ]
+  },
+  {
+    "uid": "dc185d14-9397-5164-94eb-92558ef63c53",
+    "type": "group",
+    "name": "permitted-clients",
+    "members": [
+      "be69bf62-549c-5829-9d59-b2fab361c1ca",
+      "bf09a8c8-a4ce-50be-841b-f158cc72a265"
+    ]
+  },
+  {
+    "uid": "8110f2e3-03bd-50ed-93ce-26045ec6da77",
+    "type": "service-tcp",
+    "name": "api-tls",
+    "port": "443"
+  },
+  {
+    "uid": "6340fc45-ca0d-5b01-9fde-5696b827577e",
+    "type": "service-tcp",
+    "name": "api-alt-tls",
+    "port": "8443"
+  },
+  {
+    "uid": "d5718a76-3ebd-5953-8706-854e00220521",
+    "type": "service-udp",
+    "name": "metrics",
+    "port": "8125"
+  },
+  {
+    "uid": "60c38acc-5dae-5411-b9ae-2ffe32d2dded",
+    "type": "service-tcp",
+    "name": "maintenance",
+    "port": "22"
+  },
+  {
+    "uid": "7b1c22fe-be73-56ed-8803-b69608ae4860",
+    "type": "service-group",
+    "name": "api-ports",
+    "members": [
+      "8110f2e3-03bd-50ed-93ce-26045ec6da77",
+      "6340fc45-ca0d-5b01-9fde-5696b827577e"
+    ]
+  }
+]
